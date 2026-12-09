@@ -1,0 +1,8 @@
+{
+  "name": "Remix Kopi Senja POS",
+  "description": "Sistem kasir (POS) dan pemesanan kedai kopi modern dengan kustomisasi varian, perhitungan pajak dan promo otomatis, pembayaran Tunai/QRIS/E-Wallet, struk digital siap cetak, serta ringkasan penjualan harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
